@@ -243,7 +243,11 @@ void loadGraphics1()
 	
 	extractFromBpa("MENU.BPA", graphicsGeneral.bgcopPal, "bgcop.pal");
 	extractFromBpa("MENU.BPA", textureTemp, "15x150.bpk");
-	//copyImageToBuffer((int)textureTemp, graphicsGeneral.t15x150Bpk);
+	//Mascara de 10 cuadros de 15x15 de las transiciones entre pantallas (sub_42C4A0, sub_42C560).
+	//Estaba comentada: la mascara quedaba sin inicializar. En Debug el relleno 0xCD la vuelve opaca
+	//y las transiciones se veian bien; en Release copiaba al azar y mezclaba las dos pantallas.
+	//El original la descomprime aqui (0x418FEC).
+	copyImageToBuffer((int)textureTemp, (int)graphicsGeneral.t15x150Bpk);
 	extractFromBpa("MENU.BPA", textureTemp, "f-big3a.bpk");
 	copyImageToBuffer((int)textureTemp,graphicsGeneral.fbig3aBpk);
 	extractFromBpa("MENU.BPA", textureTemp, "f-sma3a.bpk");
