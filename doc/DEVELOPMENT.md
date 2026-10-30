@@ -98,6 +98,7 @@ that came back again and again:
   workaround becomes the bug.
 - **Release finds more.** With optimisation and `/GS`, buffers smaller than in the original and loops
   over 20 drivers where the original does 19 crash; test there before calling something fixed.
+  Debug also hides uninitialised buffers: its 0xCD fill made the unloaded transition mask opaque.
 
 ## Known issues
 

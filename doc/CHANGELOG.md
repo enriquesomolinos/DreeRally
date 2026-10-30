@@ -32,6 +32,8 @@ Menus, shop and events
 - Sponsor, hitman, drug, sabotage and loan popups, the hitman contract and the prize table.
 - Shop: animations and their frame tables, the armour crash, the cursor, trade-in rounding, buying
   a car, the game-over check, car colour ramps.
+- Screen changes: the transition mask is loaded (Release mixed the two screens) and the car no
+  longer flashes alone on black.
 - Menus: box heights, the game menu cursor, "Continue Racing" / "Enter The Shop", the news strip and
   True Tom's 19 news items, the original font spacing, the volume screens, key names in the
   keyboard, gamepad and F1 screens, and gamepad navigation.
