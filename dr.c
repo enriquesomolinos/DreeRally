@@ -10507,7 +10507,11 @@ void   startRace(int a1, int numberOfParticipants)
   v13 = malloc(0x5F370u);
   trxSCE5Bpk_4A7A28 = v13;
   
-  v14 = malloc(0x19400u);
+  //El original pide 0x19400 (dword_464F14 queda con 201 filas de 512), pero la bandera de llegada
+  //del cuarto piloto en la barra izquierda (drawLeftRaceBar_414220, 22x28 desde la fila 174) pinta
+  //hasta la fila 201: un byte fuera del bloque que rompia el heap al liberar al final de la
+  //carrera o al salir. Una fila mas de margen; no se ve en pantalla.
+  v14 = malloc(0x19400u + 512);
   dword_464F14 = v14 + 512;
   
   v15 = malloc(0x96000u);

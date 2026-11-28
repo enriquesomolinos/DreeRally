@@ -17,6 +17,8 @@ Race
   the track no longer crash the race.
 - Graphics: light tables read unsigned (no dotted headlight cones), shadows, turbo flame, skid
   smoke, start and finish message boxes, the HUD damage percentage and lap minutes.
+- The race back buffer has one more row: the finish flag of the fourth driver in the left bar
+  wrote one byte past it, as in `dr.exe`, and broke the heap at the end of some races or on exit.
 - Tracks: circuit file names on medium, hard and arena races, the original track list per
   difficulty, reversed circuits keep each car's sprites, and every track keeps its own name
   (lap record voice and pause music).
