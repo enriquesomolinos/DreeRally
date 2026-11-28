@@ -1120,7 +1120,9 @@ LABEL_112:
       }
       while ( v105 );*/
 	  strcpy(raceParticipant[iRacePArticipant].name, drivers[v103].name);
-      //strupr((char *)v102);
+      //El original lo pasa a mayusculas (_strupr sobre 0x4A7A60): la fuente de carrera no tiene
+      //minusculas y del nombre del jugador ("Mariano") solo se veia la inicial.
+      _strupr(raceParticipant[iRacePArticipant].name);
       v106 = raceIdParticipants[v101];
 	  raceParticipant[iRacePArticipant].damage = drivers[v106].damage;
 	  raceParticipant[iRacePArticipant].engine = drivers[v106].engine;
