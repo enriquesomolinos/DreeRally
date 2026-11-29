@@ -17,6 +17,10 @@ Race
   the track no longer crash the race.
 - Graphics: light tables read unsigned (no dotted headlight cones), shadows, turbo flame, skid
   smoke, start and finish message boxes, the HUD damage percentage and lap minutes.
+- The race back buffer has one more row: the finish flag of the fourth driver in the left bar
+  wrote one byte past it, as in `dr.exe`, and broke the heap at the end of some races or on exit.
+- The triangle filler of headlights, shadows and 3D objects picks the lowest vertex as `dr.exe`
+  does: at some car angles a headlight stretched sideways to the edge of the screen.
 - Tracks: circuit file names on medium, hard and arena races, the original track list per
   difficulty, reversed circuits keep each car's sprites, and every track keeps its own name
   (lap record voice and pause music).
@@ -32,6 +36,8 @@ Menus, shop and events
 - Sponsor, hitman, drug, sabotage and loan popups, the hitman contract and the prize table.
 - Shop: animations and their frame tables, the armour crash, the cursor, trade-in rounding, buying
   a car, the game-over check, car colour ramps.
+- Screen changes: the transition mask is loaded (Release mixed the two screens) and the car no
+  longer flashes alone on black.
 - Menus: box heights, the game menu cursor, "Continue Racing" / "Enter The Shop", the news strip and
   True Tom's 19 news items, the original font spacing, the volume screens, key names in the
   keyboard, gamepad and F1 screens, and gamepad navigation.
