@@ -19,6 +19,8 @@ Race
   smoke, start and finish message boxes, the HUD damage percentage and lap minutes.
 - The race back buffer has one more row: the finish flag of the fourth driver in the left bar
   wrote one byte past it, as in `dr.exe`, and broke the heap at the end of some races or on exit.
+- The triangle filler of headlights, shadows and 3D objects picks the lowest vertex as `dr.exe`
+  does: at some car angles a headlight stretched sideways to the edge of the screen.
 - Tracks: circuit file names on medium, hard and arena races, the original track list per
   difficulty, reversed circuits keep each car's sprites, and every track keeps its own name
   (lap record voice and pause music).

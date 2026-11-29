@@ -103,7 +103,7 @@ int   iluminateTriangle_43D530(int pos1x, int pos1y, int pos2x, int pos2y, int p
     }
     else
     {
-        v10 = pos2y > pos3y ? 0 : 4;
+        v10 = pos1y > pos3y ? 0 : 4; //dr.exe compara y1 con y3 (0x43D586: cmp esi,eax); con y2 el vertice de abajo salia mal y la luz se estiraba hasta el borde
     }
     v11 = positions[1 + v8];
     //v11 = *(&v48 + v8);

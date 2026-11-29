@@ -54,6 +54,8 @@ Environment variables to reach a situation without playing up to it:
   `-UpdateBaseline` rewrites the baseline after fixing old warnings.
 - `scripts\Test-RacePalette.ps1` builds and runs `tests/race_palette_test.c` (palette and race smoke
   routines) without the game.
+- `scripts\Test-LightTriangle.ps1` builds and runs `tests/light_triangle_test.c`: the triangle filler
+  shared by headlights, track shadows and the 3D objects must light the same pixels in any vertex order.
 
 ## The original executable as reference
 
